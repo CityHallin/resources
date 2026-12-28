@@ -1,2 +1,3 @@
-# resources
+# Resources
+
 Public resources
